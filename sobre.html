@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- google font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,
+opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital
+,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- google font -->
+
+    <!-- bootstrep icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- bootstrep icons -->
+    <!-- scripts de js -->
+    <script src="js/menu.js" defer></script>
+    <script src="js/btn-menu-mob.js" defer></script>
+
+    <title>pedro pitágora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css" media="screen">
+
+    <style>
+        .seco{
+            border: 2px solid #000;
+            text-align: center;
+            margin:30px;
+            box-shadow:  10px 10px 10px #000;
+        
+           
+        }
+        .seco:hover{
+            transition: 2s ease;
+            transform: scale(1.1);
+            cursor: pointer;
+            border-radius: 5px;
+            background-color: beige;
+        }
+        .todos{
+            display:grid;
+            grid-template-columns: repeat(3, 2fr);
+            box-shadow: inset 10px 10px 10px #000;
+            
+            
+        }
+        .letra{
+            font-size:50px
+        }
+        .letra:hover{
+            cursor: pointer;
+            transition: 2s ease;
+            transform: scale(1.0.5);
+            color: #000;
+            font-weight: 800;
+
+        }
+
+        
+        ul{
+            list-style-type: none;
+        }
+        @media screen and (max-width:878px) {
+            .todos {
+                display: block;
+            }
+        }
+        .tema{
+            text-align: center;
+            color: rgb(34, 19, 1);
+            font-size: 20px;
+            font-weight: 2000;
+        }
+        .letra{
+            font-size: 12px; 
+        
+        }
+        .meu{
+            text-align: center;
+            background-color: #ececec;
+        }
+        .pri{
+            font-weight: 800;
+            font-size: 40px;
+        }
+        .pri:hover{
+            cursor: pointer;
+            transition: 2s ease;
+            transform: scale(1.2);
+            color: #000;
+            font-weight: 400;
+
+        }
+        
+          
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="interface">
+            <section class="logo">
+                <img class="logo-branca" src="img/logo.jpeg" alt="logotipo do site" width="50">
+                <img class="logo-preta" src="img/logo.jpeg" alt="logotipo do site" width="50">
+            </section>
+
+            <section class="menu-desktop">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                        <!-- <li><a href="sobre.html">Sobre-nós</a></li> -->
+                        <li><a href="polos.html">polos-pitágora</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="btn-contacto">
+
+                <a href="+contactos.html">
+                    <button>contacto</button>
+                </a>
+            </section>
+            <div class="btn-menu-mob" id="btn-menu-mob">
+                <div class="line-menu-mob1"></div>
+                <div class="line-menu-mob2"></div>
+            </div>
+            <section class="menu-mobile" id="menu-mobile">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                        <!-- <li><a href="sobre.html">Sobre-nós</a></li> -->
+                        <li><a href="polos.html">polos-pitágora</a></li>
+                    </ul>
+                </nav>
+            </section>
+        </div>
+
+    </header>
+
+    <section class="hero-site">
+
+        <div class="interface">
+
+            <div class="txt-hero">
+
+                <h1>Grupo escolar<span class="span"> Pedro Pitágora,LD</span></h1>
+                <p>Pitágoras de Samos
+                    <span>A luz do saber</span>
+                </p>
+                <!-- <a href="informa.html">
+        <button>Quero me inscrever</button>
+        </a>  -->
+    </section>
+    <section class="meu">
+        <h1> Grupo escolar pitágora <br>o altar do saber</h1>
+                            <br><br><br>
+        <h3 class="pri"><span>Propina escolar </span>AKZ. 36.000,00</h3>
+
+
+
+
+
+    </section>
+    <div class="todos">
+        <div class="seco">
+           <h3 class="tema"><span>Emolu</span>mento</h3>
+            <p>Inscrições e matrícula pela 1ª vez 
+                AKZ.25.000,00</p>
+            <p>Comfirmações de matrículas
+                      AKZ.20.000,00</p>
+                <br><br>
+        </div>
+        <div class="seco">
+            <h3 class="tema"><span>Cursos disponível </span></h3>
+            <p class="letra">Ensino médio técnico proficional. <br>
+                <b>(10ª  ,11ª  ,12ª ,13ª )</b></p>
+                <ul class="letra">
+                <li>Contablidade e gestáo</li>
+                <li>Gestão empresarial</li>
+                <li>Comunicaçõa social</li>
+                <li>Finança</li>
+                <li>Informática de gestão</li>
+                <li>Técnico de informática</li>
+                <li>Mecánica(máquinas e motores)</li>
+                <li>construçaõ civil (desehador projectista)</li>
+                <li>Electrónica e telecomunicações</li>
+                </ul>
+
+        </div>
+        <div class="seco">
+            <h3 class="tema"><span>Comfirmações </span>de <br> matrícula</h3>
+                <p class="letra">(De 20 de Junho à 12 de Agosto), <br>
+                confirmação de matrícula fora deste periodo, implicará 
+                pagamento do valor de matrícula.</p>
+        </div>
+
+
+    </div>
+    <div class="todos">
+        <div class="seco">
+            <h3><span>Uniformes </span>escolar<br></h3>
+            <p class="letra">T-SHIRT_____________AKZ. 20.000,00</p>
+            <p class="letra">GALA________________AKZ. 30.000,00</p>
+            <p class="letra">CASACO______________AKZ. 20.000,00</p>
+            <p class="letra">FATO OLÍMPICO_______AKZ. 30.000,00</p>
+            <P class="letra">Cartão escolar:6.000,00kz <br>
+                folhas de prova 15.000,00kz</P>
+        </div>
+        <div class="seco">
+             <h3 class="tema"><span>Transporte </span>escolar<br></h3>
+                    <p class="letra">ARREDORE________________AKZ. 30.000,00</p> 
+                    <p class="letra">DISTÂNCIA ANALIZADA_____AKZ. 40.000,00</p> 
+                    <p class="letra">LONGA DISTÂNCIA_________AKZ. 50.000,00</p> 
+                    <h3><span>Seguros escolar e livros (secretária)</span></h3>
+        </div>
+        <div class="seco">
+            <h3 class="tema"><span>Sistema </span>de pagamento</h3>
+            <ul>
+                        <li class="letra"><b>Banco BAI Nº =7331884710001</b></li>
+                        <li class="letra">IBAN: Ao06.0040.0000.7331.8847.1010.3</li>
+                        <li class="letra"><b>Banco económico Nº00021831403</b></li>
+                        <li class="letra">IBAN: Ao06.0045.0073.0002.1831.4030.6</li>
+                    </ul>
+              
+            
+            <p class="letra">Nome: PEDRO PITÁGORA,LDA OU COLÉGIO PEDRO PITÁGORA, LDA</p>
+                    
+        </div>
+        <div class="seco">
+            <h3 class="tema"><span>Horário</span></h3>
+                    <P class="letra">ATENDIMENTO AO PUBLICO: <br>
+                        de 2ª à 6ª feira das 7h:30 às 17h:00 <br>
+                        aos sábados das 8h:300 aos sábados das 8h:00 ás 12h:00
+                    </P>
+                    <h3 class="tema"><span>Distribuição </span>de <br>classes</h3>
+                    <p class="letra"><b>Manhã (10ª, 11ª, e 13ª)</b></p>
+                    <p class="letra"><b>Tarde (10ª, 11ª, 12ª e 13ª)</b></p>
+        </div>
+        <div class="seco">
+             <h3 class="tema"><span>Documentos </span>necessários<br></h3>
+
+                    <p class="letra">Declaração ou certificado de habliaçãos, cópia do B.I 
+                        ou cédula pessoal do aluno e do encarregado, cartão de vacina, atestado médico,
+                        três fotografias tipo passe. <br><br>
+                        <b>OBS:</b> Aceitamos matrícula condicional com duração de 45 dias, 
+                        em caso de documento.
+                    </p>
+        </div>
+    </div>
+
+
+    <section class="contacto">
+        <div class="interface">
+
+            <article class="text-contacto">
+                <h3>fala agora com a
+                    <span>nossa direição</span>
+                </h3>
+                <p>solicite pois os preços são acessives</p>
+            </article>
+
+            <article class="icons-contacto">
+                <a href="#">
+                    <button><i class="bi bi-whatsapp"></i>
+                        <p>chamar no whatsapp</p>
+                    </button>
+                </a>
+                <a href="#">
+                    <button><i class="bi bi-envelope-at-fill"></i>
+                        <p>chamar no e-mail</p>
+                    </button>
+                </a>
+                <a href="#">
+                    <button><i class="bi bi-telephone-fill"></i>
+                        <p>ligar</p>
+                    </button>
+                </a>
+                <a href="#">
+                    <button><i class="bi bi-ui-checks"></i>
+                        <p>chamar no whatsapp</p>
+                    </button>
+                </a>
+            </article>
+
+
+        </div>
+    </section>
+    <footer>
+        <div class="interface">
+            <section class="top-footer">
+                <a href="#"><button><i class="bi bi-instagram"></i></button></a>
+                <a href="https://www.facebook.com/share/v/1c2jDA2p2j/"><button><i class="bi bi-facebook"></i></button></a>
+                <a href="#"><button><i class="bi bi-tiktok"></i></button></a>
+            </section>
+            <section class="middle-footel">
+                <a href="+contactos.html">Contactos</a>
+                <a href="informa.html">informações</a>
+                <a href="#">tiktok</a>
+            </section>
+            <section class="bottom-footer">
+                <p>&copy; HÁ 10 ANOS AO SERVIÇO DO ENCINO E DA EDUCAÇÃO EM ANGOLA</p>
+            </section>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>

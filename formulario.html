@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pedropitagora</title>
+    <link rel="stylesheet" href="css/responsivo2.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+    <nav>
+    <div class="top-pit">
+        <div class="logo">
+        <img src="img/logo.jpeg" alt="logotipo" width="150">
+        </div>
+        <div class="pit">
+            <h1>Grupo escolar Pitágora de Samos</h1>
+        </div>
+    </div>
+    </nav>
+    <h2>Formulário para Cadastro individual</h2>
+    <section>
+    <form action="cad.php" method="GET">
+        <label for="nome">Nome Completo</label><br>
+        <input class="jano" type="text" name="nome" id="idnome" placeholder="digite o seu nome" required><br><br>
+        <label for="Data">Data de Nascimento</label><br>
+        <input class="jano" type="date" name="data" id="idata" required><br><br>
+        <label for="morada">Morada Atual</label><br>
+        <input class="jano" type="text" name="morada" id="idmorada" placeholder="Morada atual" required><br><br>
+        <h4>Escolhe um dos pólos</h4><br>
+        <label for="verde">Mundo Verde</label>
+        <input type="radio" name="verde" id="idverde"> 
+        <label for="kikuxi">Kikuxi</label>
+        <input type="radio" name="Kikuxi" id="idkikuxi">
+        <label for="neuce">Neuce</label>
+        <input type="radio" name="neuce" id="idneuce"><br><br>
+        <label for="classe">Classe Anterior</label><br>
+        <input class="jano" type="text" name="classe" id="idclasse" placeholder="digite a classe anterior"required><br><br>
+        <label for="classe">Classe Atual</label><br>
+        <input class="jano" type="text" name="classe" id="idclasse" placeholder="digite a classe atual"required><br><br>
+        <label  for="tele">Telefone</label><br>
+        <input class="jano" type="number" name="tele" id="idtele" placeholder="digite o nº do telefone" required><br><br>
+        <label for="bi">Foto do BI Frente</label><br>
+        <input class="jano" type="file" name="bi" id="idbi" required><br><br>
+        <label for="bi">Foto do BI Tras</label><br>
+        <input class="jano" type="file" name="bi" id="idbi" required><br><br>
+        <p>Adicine aque o teu certificado ou declaração da classe anterior</p><br><br>
+        <input class="jano" type="file" name="cet" id="idcet" required><br><br>
+        <br><br>
+        <input class="botao" type="submit" value="Enviar">
+    </form>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+/* *{
+    /* padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+} */ 
+body{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100hv;
+    background: #101026;
+    padding-top: 200px;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px 45px;
+    background: #1b1b2e;
+    width: 500px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    border-radius: 20px;
+}
+section h2{
+    color: rgb(255, 255, 255);
+    font-size: 2.5rem;
+    margin: 2rem;
+
+}
+section form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+form input{
+    padding: 15px;
+    outline: none;
+    border: 0;
+    margin-bottom: 20px;
+    font-size: 15px;
+    transition: all 0.5s;
+    cursor: pointer;
+
+}
+form input:focus{
+    border-radius: 15px;
+}
+form input.botao{
+    background-color: rgb(0, 89, 255);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 2s;
+}
+form input.botao:hover{
+    background-color: black;
+    color: #0026ff;
+    border-radius: 15px;
+}
+form label{
+    color: aliceblue;
+    font-size:20px ;
+    font-weight: 200;
+
+}
+form a{
+    text-decoration: none;
+    color: azure;
+}
+

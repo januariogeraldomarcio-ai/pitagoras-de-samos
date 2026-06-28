@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,
+opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital
+,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+    <title>Nossa Galeria de Foto</title>
+    <link rel="stylesheet" href="css/galeria.css ">
+    
+    
+</head>
+<body>
+    <header>
+        <nav>
+
+            
+            <ul class="navBar">
+                
+              <li class="nav-item"><a href="index.html">início</a></li> 
+              <li class="nav-item"><a href="polos.html">polos</a></li> 
+              <li class="nav-item"><a href="sobre.html">sobre-nós</a></li>     
+            </ul>
+    </header>
+    <main>
+        <header class="decora">
+            <img class="logo-branca" src="img/logo.jpeg" alt="logotipo do site" width="50">
+            <h1 class="header">Galeria de fotos</h1>
+
+            <p>
+                Explore a nossa galeria de fotos e descubra momentos especiais <br> 
+                capturados em nossas atividades e eventos. Cada imagem conta uma 
+                história única, <br> permitindo que você vivencie a essência do nosso tarabalho.
+            </p>
+        </header>
+        <br><br><br>
+        <div class="full-img" id="fullimgbox">
+            <img src="img/foto1.jpg" id="fullimg">
+            <span onclick="closefullimg()">X</span>
+        </div>
+        <section class="galeria">
+            <img src="img/foto1.jpeg"onclick="openfullimg(this.src)">
+            <img src="img/foto2.jpeg"onclick="openfullimg(this.src)">
+            <img class="foto" src="img/foto3.jpeg"onclick="openfullimg(this.src)">
+            <img src="img/foto4.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto5.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto6.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto7.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto8.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto9.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/foto10.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota1.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota2.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota3.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota4.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota5.jpeg" onclick="openfullimg(this.src)">
+            <img src="img/fota6.jpeg" onclick="openfullimg(this.src)">
+        </section>
+    </main>
+    <br><br><br><br><br><br>
+
+    <footer>
+        <div class="interface">
+            <section class="top-footer">
+                <a href="#"><button><i class="bi bi-instagram"></i></button></a>
+                <a href="https://www.facebook.com/share/v/1c2jDA2p2j/"><button><i
+                            class="bi bi-facebook"></i></button></a>
+                <a href="#"><button><i class="bi bi-tiktok"></i></button></a>
+            </section>
+            <section class="middle-footel">
+                <a href="+contactos.html">Contactos</a>
+                <a href="informa.html">informações</a>
+                <a href="Mensagens.html">Mensagem</a>
+            </section>
+            <section class="bottom-footer">
+                <p>&copy; 2025-Grupo escolar Pedro Pitágora-O altar do saber</p>
+            </section>
+        </div>
+    </footer>
+
+    <script>
+        var fullimgbox = document.getElementById("fullimgbox");
+        var fullimg = document.getElementById("fullimg");
+
+        function openfullimg(pic){
+            fullimgbox.style.display = "flex";
+            fullimg.src = pic;
+
+        }
+        function closefullimg(){
+            fullimgbox.style.display = "none";
+        }
+    </script>
+    
+</body>
+</html>
